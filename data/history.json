@@ -19,5 +19,25 @@
       "category": "short_stay"
     },
     "createdAt": "2026-03-01T09:00:00.000Z"
+  },
+  {
+    "id": "3630601c-6dbe-42be-abe9-3276cbb1922b",
+    "input": {
+      "nightlyRate": 5000,
+      "checkIn": "2026-12-01",
+      "checkOut": "2026-12-08",
+      "guests": 2,
+      "extraBed": true,
+      "season": "high"
+    },
+    "result": {
+      "nights": 7,
+      "subtotal": 80500,
+      "discounts": 8050,
+      "fees": 1610,
+      "total": 74060,
+      "category": "weekly_stay"
+    },
+    "createdAt": "2026-12-28T19:27:45.373Z"
   }
 ]
